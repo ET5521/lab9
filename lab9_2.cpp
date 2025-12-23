@@ -3,6 +3,18 @@ using namespace std;
 
 //Write the function printO() here
 
+void printO(int M,int N){
+	if(M <= 0 || N <= 0){
+		cout << "Invalid input";
+	}
+	for(int x=0; x<M ; x++){
+		for(int z=0; z<N ; z++){
+			cout << "O";
+		}
+		cout << endl;
+	}
+}
+
 int main(){
 	
 	printO(2,2);
